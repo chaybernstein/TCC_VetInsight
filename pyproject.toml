@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vetinsight"
+version = "0.1.0"
+description = "VetInsight demo"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pandas",
+  "spacy",
+  "matplotlib",
+  "requests>=2.32.3,<3",
+  "urllib3>=2.2.2,<3",
+  "charset_normalizer>=3.3.2,<4",
+  "chardet>=5,<6",
+  "numpy",
+  "PyPDF2",
+  "pymupdf",
+  "pdfplumber",
+  "pillow",
+  "pytesseract",
+  "opencv-python",
+  "ultralytics",
+  "paddleocr",
+  "pdf2image",
+  "pydantic",
+  "rapidfuzz",
+  "unidecode",
+  "fastapi",
+  "uvicorn",
+  "python-multipart",
+  "scikit-learn",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
